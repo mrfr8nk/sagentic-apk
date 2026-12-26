@@ -2,7 +2,7 @@ import type { AgentMessage, ToolResult } from '../types'
 import { loadPyodideFactory } from './pyodide'
 
 const API_BASE = 'https://generativelanguage.googleapis.com/v1beta'
-const MODEL = 'gemini-2.0-flash'
+const MODEL = 'gemini-3.8-flash'
 
 const SYSTEM_PROMPT = [
   'You are Sagentic, a compact autonomous AI agent that lives in a mobile chat app.',

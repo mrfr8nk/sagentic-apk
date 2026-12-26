@@ -56,7 +56,7 @@ export function SettingsModal({
             spellCheck={false}
           />
           <div className="text-[11px] text-[var(--muted)]/70 mt-1.5 leading-relaxed">
-            Free tier: 150 requests/min, 1,500/day on <span className="font-mono">gemini-2.0-flash</span>.
+            Free tier: 150 requests/min, 1,500/day on <span className="font-mono">gemini-3.8-flash</span>.
             Nothing leaves your phone except the chat to Google.
           </div>
         </div>
