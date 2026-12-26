@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Sagentic</string>
+    <string name="title_activity_main">Sagentic</string>
+    <string name="package_name">ai.sapiens.sagentic</string>
+    <string name="custom_url_scheme">ai.sapiens.sagentic</string>
+</resources>

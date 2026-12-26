@@ -7,3 +7,10 @@ node_modules/
 __pycache__/
 .env
 .venv/
+
+android/.gradle/
+android/build/
+android/app/build/
+android/local.properties
+android/.cxx/
+android/gradle/.gradle/

@@ -1,0 +1,11 @@
+{
+  "appId": "ai.sapiens.sagentic",
+  "appName": "Sagentic",
+  "webDir": "dist",
+  "server": {
+    "androidScheme": "https"
+  },
+  "android": {
+    "backgroundColor": "#05060f"
+  }
+}
