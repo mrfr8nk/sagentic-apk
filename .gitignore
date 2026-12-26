@@ -1,0 +1,9 @@
+node_modules
+dist
+.env
+*.local
+.agent.json
+node_modules/
+__pycache__/
+.env
+.venv/
